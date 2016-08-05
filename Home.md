@@ -3,10 +3,10 @@ API Index
 
 * Potatobase
     * Potatobase\DB
-        * [Table](Potatobase-DB-Table.md)
+        * [Table](Potatobase-DB-Table)
     * Potatobase\Migration
-        * [AbstractMigration](Potatobase-Migration-AbstractMigration.md)
+        * [AbstractMigration](Potatobase-Migration-AbstractMigration)
     * Potatobase\Shell
         * Potatobase\Shell\Task
-            * [PbMigrationTask](Potatobase-Shell-Task-PbMigrationTask.md)
+            * [PbMigrationTask](Potatobase-Shell-Task-PbMigrationTask)
 
